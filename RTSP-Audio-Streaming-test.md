@@ -95,7 +95,7 @@ RTSP Communication
 >     Session: mtabxjlcpuwpytya
 >     Date: Wed, 25 May 2016 04:12:27 GMT
 ***
-<<RTP Data Stream >>
+**RTP Data Stream**
 ***
 >     PAUSE rtsp://127.0.0.1:8554/test RTSP/1.0
 >     CSeq: 5
